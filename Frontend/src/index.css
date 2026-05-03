@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-primary-fixed-variant: #364764;
+  --color-surface-tint: #4d5f7d;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed: #ffdf91;
+  --color-on-primary-fixed: #071c36;
+  --color-on-tertiary-container: #503d00;
+  --color-on-secondary-container: #5c636d;
+  --color-primary-fixed-dim: #b5c7ea;
+  --color-surface-container-highest: #d6e3ff;
+  --color-on-surface-variant: #44474d;
+  --color-on-secondary-fixed: #151c24;
+  --color-on-tertiary-fixed-variant: #594400;
+  --color-secondary-container: #d9e0eb;
+  --color-on-primary: #ffffff;
+  --color-on-background: #071c36;
+  --color-error: #ba1a1a;
+  --color-on-secondary-fixed-variant: #404750;
+  --color-on-secondary: #ffffff;
+  --color-on-surface: #071c36;
+  --color-inverse-surface: #1f314d;
+  --color-surface-container: #e7eeff;
+  --color-outline-variant: #c4c6ce;
+  --color-secondary-fixed-dim: #c0c7d2;
+  --color-surface-container-high: #dee8ff;
+  --color-surface-dim: #c8dbfe;
+  --color-primary-fixed: #d6e3ff;
+  --color-primary-container: #0b1f3a;
+  --color-inverse-on-surface: #ecf1ff;
+  --color-secondary: #585f69;
+  --color-on-error: #ffffff;
+  --color-tertiary-container: #caa747;
+  --color-background: #f9f9ff;
+  --color-tertiary: #755b00;
+  --color-error-container: #ffdad6;
+  --color-primary: #000615;
+  --color-surface-container-low: #f0f3ff;
+  --color-on-primary-container: #7587a7;
+  --color-tertiary-fixed-dim: #e8c25f;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #75777e;
+  --color-inverse-primary: #b5c7ea;
+  --color-surface: #f9f9ff;
+  --color-surface-bright: #f9f9ff;
+  --color-on-error-container: #93000a;
+  --color-secondary-fixed: #dce3ee;
+  --color-on-tertiary-fixed: #241a00;
+  --color-surface-variant: #d6e3ff;
+
+  --font-headline: "Newsreader", serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+  --font-serif: "Newsreader", serif;
+  --font-newsreader: "Newsreader", serif;
+  --font-inter: "Inter", sans-serif;
+
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* ===== PREMIUM GRADIENT — Core CTA button style from Stitch design system ===== */
+/* Applies a "machined" metallic depth gradient from primary (#000615) → primary_container (#0b1f3a) */
+.premium-gradient {
+  background: linear-gradient(135deg, #000615 0%, #0b1f3a 100%);
+}
+
+/* Aliases used by various pages */
+.cta-gradient { background: linear-gradient(135deg, #000615 0%, #0b1f3a 100%); }
+.primary-gradient { background: linear-gradient(135deg, #000615 0%, #0b1f3a 100%); }
+
+.editorial-shadow {
+  box-shadow: 0 20px 40px -15px rgba(7, 28, 54, 0.06);
+}
+
+/* Ambient shadow for floating elements — tinted navy at 6% opacity */
+.ambient-shadow {
+  box-shadow: 0 20px 40px 0 rgba(7, 28, 54, 0.06);
+}
+
+body {
+  min-height: max(884px, 100dvh);
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body selection:bg-tertiary-fixed-dim;
+  }
+}
+
+/* Serif font alias for pages that use .serif class */
+.serif {
+  font-family: "Newsreader", serif;
+}
+
+/* Typography scale classes used by Stitch-generated pages */
+.display-lg { font-size: 3.5rem; font-family: "Newsreader", serif; letter-spacing: -0.02em; line-height: 1.05; }
+.headline-md { font-size: 1.75rem; font-family: "Newsreader", serif; letter-spacing: -0.02em; }
+.title-lg { font-size: 1.375rem; font-family: "Inter", sans-serif; }
+.body-md { font-size: 0.875rem; font-family: "Inter", sans-serif; line-height: 1.6; }
+.body-lg { font-size: 1rem; font-family: "Inter", sans-serif; line-height: 1.6; }
+.label-sm { font-size: 0.6875rem; font-family: "Inter", sans-serif; letter-spacing: 0.05em; }
+.label-md { font-size: 0.75rem; font-family: "Inter", sans-serif; letter-spacing: 0.05em; }
+/* Aliases */
+.serif-auth { font-family: "Newsreader", serif; }
